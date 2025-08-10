@@ -1,0 +1,5 @@
+fastapi[all]
+pydantic-settings
+langextract
+google-generativeai
+minio
